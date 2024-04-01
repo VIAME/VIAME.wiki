@@ -4,7 +4,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 ## Generic Add-Ons
 
-Generic add-ons provide additional functionality that  that can be applied to wider number of problems. These are detailed on this page. Lastly are default models, which are included in the base install of VIAME, but are relisted on this page for visibility and for potential download independent of a full VIAME installation.
+Generic add-ons provide additional functionality that are not present in the base installation of VIAME, but can be applied to wider number of problems and are not targeting a single domain.
 
 ### ConvNext Low-Shot Models - [All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
 

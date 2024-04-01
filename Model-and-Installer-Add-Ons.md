@@ -17,7 +17,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 **Version:** v1.0.10
 
 
-### [EM Tuna Detectors - All OS](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download)
+### EM Tuna Detectors - [All OS](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download)
 
 **Description:** 
 
@@ -27,7 +27,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Version:** 
 
-### HabCam Models (Scallop, Skate, Flatfish) - [Linux Only](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download)
+### HabCam Models (Scallop, Skate, Flatfish) - [Linux](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download)
 
 **Description:** 
 
@@ -37,7 +37,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Version:** 
 
-### [MOUSS Deep 7 Bottomfish Models - All OS](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download)
+### MOUSS Deep 7 Bottomfish Models - [All OS](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download)
 
 **Description:** 
 
@@ -47,7 +47,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Version:** 
 
-### [Penguin Head FF Models - All OS](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
+### Penguin Head FF Models - [All OS](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
 
 **Description:** 
 
@@ -57,7 +57,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Version:** 
 
-### [Sea Lion Models - All OS](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download)
+### Sea Lion Models - [All OS](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download)
 
 **Description:** 
 
@@ -68,7 +68,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 **Version:** 
 
 
-### [SEFSC 100-200 Class Fish Models - All OS](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download) 
+### SEFSC 100-200 Class Fish Models - [All OS](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download) 
 
 **Description:** 
 
@@ -81,7 +81,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 ## Generic Add-Ons
 
-### [ConvNext Low-Shot Models - All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
+### ConvNext Low-Shot Models - [All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
 
 **Description:** 
 
@@ -92,7 +92,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 **Version:** 
 
 
-### [Additional YOLO Architectures, All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
+### Additional YOLO Architectures - [All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
 
 **Description:** 
 
@@ -102,7 +102,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Version:** 
 
-### [Motion Detector Model, All OS](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
+### Motion Detector Model - [All OS](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
 
 **Description:** 
 

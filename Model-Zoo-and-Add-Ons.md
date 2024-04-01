@@ -69,7 +69,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Description:** Detect, track, and classify the Hawaiian Deep 7 bottomfish from underwater optical black and white video
 
-**Species:** Ehu (squirrelfish snapper, Etelis carbunculus), Gindai (Brigham's snapper, pristipomoides zonatus), Hapuʻupuʻu (Seale's grouper, Hawaiian grouper, hyporthodus quernus), Kalekale (Von Siebold's snapper, pristipomoides sieboldii), Lehi (silverjaw snapper, aphareus rutilans), Onaga (longtail snapper, etelis coruscans)
+**Species:** Ehu (squirrelfish snapper, etelis carbunculus), Gindai (Brigham's snapper, pristipomoides zonatus), Hapuʻupuʻu (Seale's grouper, Hawaiian grouper, hyporthodus quernus), Kalekale (Von Siebold's snapper, pristipomoides sieboldii), Lehi (silverjaw snapper, aphareus rutilans), Onaga (longtail snapper, etelis coruscans)
 
 **Authors:** NOAA PIFSC, Kitware
 

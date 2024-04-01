@@ -8,7 +8,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 * Arctic Seals *
 
-| Arctic Seals                  |
+| Arctic Seals  |                |
 | ------------- | ------------- |
 | Description   | YOLO models for detecting seals in the arcitc  |
 | Species       | Ringed Seals, Bearded Seals  |

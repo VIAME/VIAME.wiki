@@ -19,23 +19,23 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 ### EM Tuna Detectors - [All OS](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download)
 
-**Description:** 
+**Description:** Detects tuna and tuna heads/tails from public electronic monitoring data (FishNet)
 
 **Species:** 
 
-**Authors:** 
+**Authors:** NOAA PIFSC
 
-**Version:** 
+**Version:** v1.0
 
 ### HabCam Models (Scallop, Skate, Flatfish) - [Linux](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download)
 
-**Description:** 
+**Description:** Detects scallops, skates, and flatfish. Also contains background (substrate) classifiers, and optional subcategories of scallops (swimming, buried, alive vs dead)
 
-**Species:** 
+**Species:** atlantic sea scallop, skates
 
-**Authors:** 
+**Authors:** Kitware, Coonamesett Farm Foundation, NOAA NEFSC
 
-**Version:** 
+**Version:** v2.3
 
 ### MOUSS Deep 7 Bottomfish Models - [All OS](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download)
 

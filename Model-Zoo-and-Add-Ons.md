@@ -17,7 +17,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 ### Additional YOLO Architectures - [All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
 
-**Description:** Additional YOLO architectures for model training using the Darknet framework
+**Description:** Additional YOLO architectures for model training using the Darknet framework (v4, v4-csp, v7-s)
 
 **Authors/Source:** Darknet (Alexey B fork)
 

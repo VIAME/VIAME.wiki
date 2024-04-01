@@ -38,7 +38,27 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 ## Default Models
 
-### Arctic Seals - [Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) 
+### Fish Detector - [All OS](https://data.kitware.com/api/v1/item/660a2e5aaa5c8de3874c4160/download)
+
+**Description:** A detection model aimed at detecting fish in an image without additional species labels. This is packaged in VIAME by default.
+
+**Authors/Source:** Kitware
+
+**Training Data:** FishTrack23 dataset
+
+**Architectures/Frameworks:** NetHarn, MMDetection / Cascade R-CNN
+
+**Version:** v1.6
+
+### Generic Object Detector - [All OS](https://data.kitware.com/api/v1/item/626e05b54acac99f425acc46/download)
+
+**Description:** A detection model aimed at putting boxes around arbitrary objects in the scene without any additional labels. This is packaged in VIAME by default.
+
+**Authors/Source:** Kitware
+
+**Architectures/Frameworks:** Darknet / YOLOv4-CSP
+
+**Version:** v1.5
 
 
 ## Problem-Specific Models

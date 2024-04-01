@@ -79,9 +79,9 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 **Version:** 
 
 
-### Generic Add-Ons
+## Generic Add-Ons
 
-* [ConvNext Low-Shot Models - All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
+### [ConvNext Low-Shot Models - All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
 
 **Description:** 
 

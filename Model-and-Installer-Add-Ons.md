@@ -12,7 +12,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Species:** Ringed Seals, Bearded Seals
 
-**Authors:** NOAA AKFSC Marine Mammals Lab 
+**Authors:** NOAA AKFSC Marine Mammals Lab, Yuval B, Microsoft, Kitware
 
 **Version:** v1.0.10
 

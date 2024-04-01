@@ -6,8 +6,19 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Problem-Specific Models:** <br>
 
-* [Arctic Seals Models, Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download) <br>
-* [Arctic Seals Models, Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) <br>
+* Arctic Seals *
+
+| Arctic Seals                  |
+| ------------- | ------------- |
+| Description   | YOLO models for detecting seals in the arcitc  |
+| Species       | Ringed Seals, Bearded Seals  |
+| Authors       | NOAA AKFSC Marine Mammals Lab  |
+| Version       | v2.0  |
+| Download      | [Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) |
+
+
+
+
 * [EM Tuna Detectors, All OS](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download) <br>
 * [HabCam Models (Scallop, Skate, Flatfish), Linux](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download) <br>
 * [MOUSS Deep 7 Bottomfish Models, All OS](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download) <br>

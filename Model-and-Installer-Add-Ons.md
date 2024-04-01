@@ -6,10 +6,10 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Problem-Specific Models:** <br>
 
-* Arctic Seals *
 | Name | Description|
-|------|------------|
+| ------ | ------------ |
 | Arctic Seals | Description: YOLO models for detecting seals in the Arctic |
+
 Species: Ringed Seals, Bearded Seals
 Authors: NOAA AKFSC Marine Mammals Lab
 Version: v1.0.10 <br>

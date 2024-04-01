@@ -18,5 +18,5 @@ Custom installations of VIAME are usually developed for a specific groups needs,
 
 **Description:** Older versions of VIAME, generally provided for debugging purposes.
 
-[VIAME, v0.20.1, Linux, GPU Enabled](https://drive.google.com/file/d/14gWzOSZK3_2ft32aYmUuP50IS4NTKqzX/view?usp=drive_link)
+[VIAME, v0.20.1, Linux, GPU Enabled](https://drive.google.com/file/d/14gWzOSZK3_2ft32aYmUuP50IS4NTKqzX/view?usp=drive_link) <br>
 [VIAME, v0.20.1, Windows, GPU Enabled](https://drive.google.com/file/d/1HzDRq5Ughz2OFDZsVr2g78Pt-ylLIkDN/view?usp=drive_link)

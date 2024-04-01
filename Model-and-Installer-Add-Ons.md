@@ -7,14 +7,14 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 **Problem-Specific Models:** <br>
 
 * Arctic Seals *
-
-| Arctic Seals  |                |
-| ------------- | ------------- |
-| Description   | YOLO models for detecting seals in the arcitc  |
-| Species       | Ringed Seals, Bearded Seals  |
-| Authors       | NOAA AKFSC Marine Mammals Lab  |
-| Version       | v2.0  |
-| Download      | [Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) |
+| Name | Description|
+|------|------------|
+| Arctic Seals | 
+Description: YOLO models for detecting seals in the Arctic 
+Species: Ringed Seals, Bearded Seals
+Authors: NOAA AKFSC Marine Mammals Lab
+Version: v1.0.10 <br>
+Download: [Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) |
 
 
 

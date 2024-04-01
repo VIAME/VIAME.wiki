@@ -1,4 +1,4 @@
-# Model Wiki and Add-On Summary
+## Summary
 
 There are a number of existing models people have developed for a variety of specific problems, and additionally add-ons which contain additional functionalities beyond those in the base VIAME installers that can be applied to wider number of problems. These are detailed on this page.
 

@@ -16,7 +16,23 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 | **Version:** | v1.0.10 |
 | **Download:** | [Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) |
 
-
++----------------------+-------------------------------------+
+| **Title**            | Control Your Home with Raspberry Pi |
++----------------------+-------------------------------------+
+| **Author**           | Koen Vervloesem                     |
++----------------------+-------------------------------------+
+| **Publication date** | 2020-08-17                          |
++----------------------+-------------------------------------+
+| **Number of pages**  | 331                                 |
++----------------------+-------------------------------------+
+| **Price**            | € 37.50                             |
++----------------------+-------------------------------------+
+| **ISBN-13**          | 978-1-907920-94-3                   |
++----------------------+-------------------------------------+
+| **ISBN-10**          | 1-907920-94-3                       |
++----------------------+-------------------------------------+
+| **Publisher**        | Elektor International Media (EIM)   |
++----------------------+-------------------------------------+
 
 
 * [EM Tuna Detectors, All OS](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download) <br>

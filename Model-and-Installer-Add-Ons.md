@@ -1,12 +1,12 @@
-**Model Wiki and Add-On Summary:** <br>
+# Model Wiki and Add-On Summary:
 
 There are a number of existing models people have developed for a variety of specific problems, and additionally add-ons which contain additional program functionality beyond those in the base VIAME installers that can be applied to wider number of problems. These are detailed on this page.
 
 To install models or add-ons, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folder structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged.
 
-**Problem-Specific Models:** <br>
+## Problem-Specific Models:
 
-**Arctic Seals**
+### Arctic Seals
 
 |     |     |
 | --- | --- |
@@ -26,7 +26,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 * [Sea Lion Models, All OS](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download) <br>
 * [SEFSC 100-200 Class Fish Models, All OS](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download) 
 
-**Generic Add-Ons:** <br>
+## Generic Add-Ons:
 
 * [ConvNext Low-Shot Models, All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download) <br>
 * [Additional YOLO Architectures, All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download) <br>

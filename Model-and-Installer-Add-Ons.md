@@ -17,18 +17,98 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 **Version:** v1.0.10
 
 
+### [EM Tuna Detectors](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download)
+
+**Description:** 
+
+**Species:** 
+
+**Authors:** 
+
+**Version:** 
+
+### [HabCam Models (Scallop, Skate, Flatfish), Linux](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download)
+
+**Description:** 
+
+**Species:** 
+
+**Authors:** 
+
+**Version:** 
+
+### [MOUSS Deep 7 Bottomfish Models, All OS](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download)
+
+**Description:** 
+
+**Species:** 
+
+**Authors:** 
+
+**Version:** 
+
+### [Penguin Head FF Models, All OS](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
+
+**Description:** 
+
+**Species:** 
+
+**Authors:** 
+
+**Version:** 
+
+### [Sea Lion Models, All OS](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download)
+
+**Description:** 
+
+**Species:** 
+
+**Authors:** 
+
+**Version:** 
 
 
-* [EM Tuna Detectors, All OS](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download) <br>
-* [HabCam Models (Scallop, Skate, Flatfish), Linux](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download) <br>
-* [MOUSS Deep 7 Bottomfish Models, All OS](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download) <br>
-* [Penguin Head FF Models, All OS](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download) <br>
-* [Sea Lion Models, All OS](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download) <br>
-* [SEFSC 100-200 Class Fish Models, All OS](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download) 
+### [SEFSC 100-200 Class Fish Models, All OS](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download) 
 
-## Generic Add-Ons
+**Description:** 
 
-* [ConvNext Low-Shot Models, All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download) <br>
-* [Additional YOLO Architectures, All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download) <br>
-* [Motion Detector Model, All OS](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download) <br>
+**Species:** 
+
+**Authors:** 
+
+**Version:** 
+
+
+### Generic Add-Ons
+
+* [ConvNext Low-Shot Models, All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
+
+**Description:** 
+
+**Species:** 
+
+**Authors:** 
+
+**Version:** 
+
+
+### [Additional YOLO Architectures, All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
+
+**Description:** 
+
+**Species:** 
+
+**Authors:** 
+
+**Version:** 
+
+### [Motion Detector Model, All OS](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
+
+**Description:** 
+
+**Species:** 
+
+**Authors:** 
+
+**Version:** 
 

@@ -1,8 +1,11 @@
-There are a number of existing models people have developed for a variety of projects, listed below. 
+**Model Wiki and Add-On Summary:** <br>
 
-To install Add-Ons or Patches, copy them into an existing VIAME installation folder. Folders should match, for example, the Add-On packages contains a 'configs' folder, and the main installation also contains a 'configs' folder so they should just be merged.
+There are a number of existing models people have developed for a variety of problems, and additionally add-ons which contain additional program functionality beyond those in the base VIAME installers.
 
-**Optional Add-Ons and Model Files:** <br>
+To install add-ons or models, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folders structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged.
+
+**Additional Models:** <br>
+
 * [Additional YOLO Architectures, All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download) <br>
 * [Arctic Seals Models, Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download) <br>
 * [Arctic Seals Models, Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) <br>

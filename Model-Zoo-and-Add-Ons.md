@@ -1,6 +1,6 @@
 ## Summary
 
-There are a number of models people have developed for specific domains/target species, and additionally add-ons with functionalities that can be applied to wider number of problems outside of those in the base VIAME installations. These are detailed on this page. Secondly are default models, which are included in the base install of VIAME, but are relisted on this page for visibility and for potential download independent of a full VIAME installation.
+There are a number of models people have developed for specific domains/target species, and additionally add-ons (not in the base VIAME installers) that can be applied to wider number of problems. These are detailed on this page. Lastly are default models, which are included in the base install of VIAME, but are relisted on this page for visibility and for potential download independent of a full VIAME installation.
 
 To install models or add-ons, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folder structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged. Some models are specific to a certain operating system (OS), while others can be used on any OS.
 

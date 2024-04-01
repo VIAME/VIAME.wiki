@@ -35,7 +35,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Authors:** Kitware, Coonamesett Farm Foundation, NOAA NEFSC
 
-**Version:** v2.3
+**Version:** v2.2
 
 ### MOUSS Deep 7 Bottomfish Models - [All OS](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download)
 
@@ -45,7 +45,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Authors:** 
 
-**Version:** 
+**Version:** v2.1
 
 ### Penguin Head FF Models - [All OS](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
 
@@ -55,7 +55,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Authors:** 
 
-**Version:** 
+**Version:** v1.1
 
 ### Sea Lion Models - [All OS](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download)
 
@@ -65,7 +65,7 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Authors:** 
 
-**Version:** 
+**Version:** v2.11
 
 
 ### SEFSC 100-200 Class Fish Models - [All OS](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download) 
@@ -76,39 +76,33 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Authors:** 
 
-**Version:** 
+**Version:** v2.4.3
 
 
 ## Generic Add-Ons
 
 ### ConvNext Low-Shot Models - [All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
 
-**Description:** 
+**Description:** Training configs useful for generating models with less training data than normal (convnext, others) using code built on top of the mmdetection framework
 
-**Species:** 
+**Authors/Source:** Kitware, DARPA
 
-**Authors:** Kitware, DARPA
-
-**Version:** 
+**Version:** v1.1
 
 
 ### Additional YOLO Architectures - [All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
 
-**Description:** 
+**Description:** Additional YOLO architectures for model training using the Darknet framework
 
-**Species:** 
+**Authors/Source:** Darknet (Alexey B fork)
 
-**Authors:** 
-
-**Version:** 
+**Version:** v1.0
 
 ### Motion Detector Model - [All OS](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
 
-**Description:** 
+**Description:** A model aimed at detecting just moving objects within a scene
 
-**Species:** 
+**Authors/Source:** Kitware
 
-**Authors:** Kitware
-
-**Version:** 
+**Version:** v1.0
 

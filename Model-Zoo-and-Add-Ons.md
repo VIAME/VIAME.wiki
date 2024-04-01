@@ -1,6 +1,6 @@
 ## Summary
 
-There are a number of models people have developed for specific domains/target species, and additionally add-ons with functionalities that can be applied to wider number of problems outside of those in the base VIAME installations. These are detailed on this page.
+There are a number of models people have developed for specific domains/target species, and additionally add-ons with functionalities that can be applied to wider number of problems outside of those in the base VIAME installations. These are detailed on this page. Secondly are default models, which are included in the base install of VIAME, but are relisted on this page for visibility and for potential download independent of a full VIAME installation.
 
 To install models or add-ons, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folder structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged. Some models are specific to a certain operating system (OS), while others can be used on any OS.
 
@@ -8,7 +8,9 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 ### ConvNext Low-Shot Models - [All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
 
-**Description:** Training configs useful for generating models with less training data than normal (convnext, others) using code built on top of the mmdetection framework
+**Description:** Training configs useful for generating models with less training data than normal
+
+**Architectures/Frameworks:** convnext, mmdetection with custom loss
 
 **Authors/Source:** Kitware, DARPA
 
@@ -17,11 +19,14 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 ### Additional YOLO Architectures - [All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
 
-**Description:** Additional YOLO architectures for model training using the Darknet framework (v4, v4-csp, v7-s)
+**Description:** Additional YOLO architectures for model training
+
+**Architectures/Frameworks:** Darknet / YOLO-v4, YOLO-v4-csp, YOLO-v7-s
 
 **Authors/Source:** Darknet (Alexey B fork)
 
 **Version:** v1.0
+
 
 ### Motion Detector Model - [All OS](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
 
@@ -30,6 +35,10 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 **Authors/Source:** Kitware
 
 **Version:** v1.0
+
+## Default Models
+
+### Arctic Seals - [Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) 
 
 
 ## Problem-Specific Models

@@ -4,6 +4,34 @@ There are a number of models people have developed for specific domains/target s
 
 To install models or add-ons, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folder structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged. Some models are specific to a certain operating system (OS), while others can be used on any OS.
 
+## Generic Add-Ons
+
+### ConvNext Low-Shot Models - [All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
+
+**Description:** Training configs useful for generating models with less training data than normal (convnext, others) using code built on top of the mmdetection framework
+
+**Authors/Source:** Kitware, DARPA
+
+**Version:** v1.1
+
+
+### Additional YOLO Architectures - [All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
+
+**Description:** Additional YOLO architectures for model training using the Darknet framework
+
+**Authors/Source:** Darknet (Alexey B fork)
+
+**Version:** v1.0
+
+### Motion Detector Model - [All OS](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
+
+**Description:** A model aimed at detecting just moving objects within a scene
+
+**Authors/Source:** Kitware
+
+**Version:** v1.0
+
+
 ## Problem-Specific Models
 
 ### Arctic Seals - [Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) 
@@ -77,31 +105,3 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 **Authors:** 
 
 **Version:** v2.4.3
-
-
-## Generic Add-Ons
-
-### ConvNext Low-Shot Models - [All OS](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
-
-**Description:** Training configs useful for generating models with less training data than normal (convnext, others) using code built on top of the mmdetection framework
-
-**Authors/Source:** Kitware, DARPA
-
-**Version:** v1.1
-
-
-### Additional YOLO Architectures - [All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
-
-**Description:** Additional YOLO architectures for model training using the Darknet framework
-
-**Authors/Source:** Darknet (Alexey B fork)
-
-**Version:** v1.0
-
-### Motion Detector Model - [All OS](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
-
-**Description:** A model aimed at detecting just moving objects within a scene
-
-**Authors/Source:** Kitware
-
-**Version:** v1.0

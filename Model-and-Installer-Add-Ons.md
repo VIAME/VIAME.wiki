@@ -105,4 +105,3 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 **Authors/Source:** Kitware
 
 **Version:** v1.0
-

@@ -1,6 +1,6 @@
 # Model Wiki and Add-On Summary
 
-There are a number of existing models people have developed for a variety of specific problems, and additionally add-ons which contain additional program functionality beyond those in the base VIAME installers that can be applied to wider number of problems. These are detailed on this page.
+There are a number of existing models people have developed for a variety of specific problems, and additionally add-ons which contain additional functionalities beyond those in the base VIAME installers that can be applied to wider number of problems. These are detailed on this page.
 
 To install models or add-ons, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folder structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged.
 

@@ -55,11 +55,11 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 **Version:** v1.0
 
-### HabCam Models (Scallop, Skate, Flatfish) - [Linux](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download)
+### HabCam Models - [Linux](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download)
 
-**Description:** Detects scallops, skates, and flatfish. Also contains background (substrate) classifiers, and optional subcategories of scallops (swimming, buried, alive vs dead)
+**Description:** Detects scallops, skates, and flatfish. Also contains background (substrate) classifiers, and optional subcategories of scallops (swimming, buried, alive vs dead). Trained on a sensor with color imagery pointing roughly straight down at the benthic sea floor.
 
-**Species:** atlantic sea scallop, skates
+**Species:** Atlantic Sea Scallop (placopecten magellanicus), Skates, Flatfish
 
 **Authors:** Kitware, Coonamesett Farm Foundation, NOAA NEFSC
 
@@ -67,41 +67,41 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 ### MOUSS Deep 7 Bottomfish Models - [All OS](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download)
 
-**Description:** 
+**Description:** Detect, track, and classify the Hawaiian Deep 7 bottomfish from underwater optical black and white video
 
-**Species:** 
+**Species:** Ehu (squirrelfish snapper, Etelis carbunculus), Gindai (Brigham's snapper, pristipomoides zonatus), Hapuʻupuʻu (Seale's grouper, Hawaiian grouper, hyporthodus quernus), Kalekale (Von Siebold's snapper, pristipomoides sieboldii), Lehi (silverjaw snapper, aphareus rutilans), Onaga (longtail snapper, etelis coruscans)
 
-**Authors:** 
+**Authors:** NOAA PIFSC, Kitware
 
 **Version:** v2.1
 
 ### Penguin Head FF Models - [All OS](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
 
-**Description:** 
+**Description:** Classifies the viewpoint of penguins using imagery from head mounted cameras
 
-**Species:** 
+**Species:** Krill, Penguins
 
-**Authors:** 
+**Authors:** NOAA SWFSC
 
 **Version:** v1.1
 
 ### Sea Lion Models - [All OS](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download)
 
-**Description:** 
+**Description:** Detects sea lions from high resolution aerial surveys
 
-**Species:** 
+**Species:** Steller Sea Lions, Fur Seals
 
-**Authors:** 
+**Authors:** NOAA AKFSC MML
 
 **Version:** v2.11
 
 
 ### SEFSC 100-200 Class Fish Models - [All OS](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download) 
 
-**Description:** 
+**Description:** Detects, tracks, and classifies a large number (~140) of fish species, mostly in the Gulf of Mexico
 
-**Species:** 
+**Species:** Multiple
 
-**Authors:** 
+**Authors:** NOAA SEFSC, Kitware
 
 **Version:** v2.4.3

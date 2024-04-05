@@ -2,7 +2,7 @@
 
 There are a couple forms of documentation covering VIAME:
 
-1. This wiki, currently just containing a [model archive](https://github.com/VIAME/VIAME/wiki/Model-and-Installer-Add-Ons) for VIAME
+1. This wiki, currently just containing a [model archive](https://github.com/VIAME/VIAME/wiki/Model-Zoo-and-Add-Ons) for VIAME
 
 2. A [quick-start guide](https://data.kitware.com/api/v1/item/5fdaf1dd2fa25629b99843f8/download) meant for first time users using the desktop version
 

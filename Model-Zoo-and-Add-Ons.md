@@ -8,7 +8,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 ### ConvNext Low-Shot Models
 
-*[Download](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)*
+[Download](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
 
 **Description:** Training configs useful for generating models with less training data than normal
 

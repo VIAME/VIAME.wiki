@@ -19,7 +19,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 [Download (Linux)](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
 
 
-### Additional YOLO Architectures - [All OS](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
+### Additional YOLO Architectures
 
 **Description:** Additional YOLO architectures for model training
 
@@ -29,8 +29,10 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Version:** v1.0
 
+[Download (All OS)](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
 
-### Motion Detector Model - [All OS](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
+
+### Motion Detector Model
 
 **Description:** A model aimed at detecting just moving objects within a scene
 
@@ -38,11 +40,13 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Version:** v1.0
 
+[Download (All OS)](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
+
 ## Default Models
 
 Default models are included in the base install of VIAME, but are relisted on this page for visibility and for potential download outside of a full VIAME installation.
 
-### Fish Detector - [All OS](https://data.kitware.com/api/v1/item/660a2e5aaa5c8de3874c4160/download)
+### Fish Detector
 
 **Description:** A detection model aimed at detecting fish in an image without additional species labels. This is packaged in VIAME by default.
 
@@ -54,7 +58,9 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Version:** v1.6
 
-### Generic Object Detector - [All OS](https://data.kitware.com/api/v1/item/626e05b54acac99f425acc46/download)
+[Download (All OS)](https://data.kitware.com/api/v1/item/660a2e5aaa5c8de3874c4160/download)
+
+### Generic Object Detector
 
 **Description:** A detection model aimed at putting boxes around arbitrary objects in the scene without any additional labels. This is packaged in VIAME by default.
 
@@ -64,12 +70,14 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Version:** v1.5
 
+[Download (All OS)](https://data.kitware.com/api/v1/item/626e05b54acac99f425acc46/download)
+
 
 ## Problem-Specific Models
 
 This list contains models people have developed for specific domains and target species. They are not packaged within the VIAME base installers.
 
-### Arctic Seals - [Windows](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Linux](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) 
+### Arctic Seals
 
 **Description:** YOLO models for detecting seals in the Arctic
 
@@ -79,8 +87,10 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v1.0.10
 
+[Download (Windows)](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Download (Linux)](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) 
 
-### EM Tuna Detectors - [All OS](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download)
+
+### EM Tuna Detectors
 
 **Description:** Detects tuna and tuna heads/tails from public electronic monitoring data (FishNet)
 
@@ -90,7 +100,9 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v1.0
 
-### HabCam Models - [Linux](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download)
+
+### HabCam Models
 
 **Description:** Detects scallops, skates, and flatfish. Also contains background (substrate) classifiers, and optional subcategories of scallops (swimming, buried, alive vs dead). Trained on a sensor with color imagery pointing roughly straight down at the benthic sea floor.
 
@@ -100,7 +112,10 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v2.2
 
-### MOUSS Deep 7 Bottomfish Models - [All OS](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download)
+[Download (Linux)](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download)
+
+
+### MOUSS Deep 7 Bottomfish Models
 
 **Description:** Detect, track, and classify the Hawaiian Deep 7 bottomfish from underwater optical black and white video
 
@@ -110,7 +125,10 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v2.1
 
-### Penguin Head FF Models - [All OS](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/627b3282c4da86e2cd3abb5d/download)
+
+
+### Penguin Head FF Models
 
 **Description:** Classifies the viewpoint of penguins using imagery from head mounted cameras
 
@@ -120,7 +138,9 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v1.1
 
-### Sea Lion Models - [All OS](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
+
+### Sea Lion Models
 
 **Description:** Detects sea lions from high resolution aerial surveys
 
@@ -130,8 +150,10 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v2.11
 
+[Download (All OS)](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download)
 
-### SEFSC 100-200 Class Fish Models - [All OS](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download) 
+
+### SEFSC 100-200 Class Fish Models
 
 **Description:** Detects, tracks, and classifies a large number (~140) of fish species, mostly in the Gulf of Mexico
 
@@ -140,3 +162,5 @@ This list contains models people have developed for specific domains and target 
 **Authors:** NOAA SEFSC, Kitware
 
 **Version:** v2.4.3
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download)

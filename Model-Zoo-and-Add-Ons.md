@@ -31,6 +31,15 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 [Download (All OS)](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
 
+### Additional Fish Detection Models
+
+**Description:** Additional models which just fish within an image (as single class detectors), including models which use or don't use motion information, and slower fusion models. These model majorly targets underwater fish. This contains models beyond the single default fish detector within VIAME.
+
+**Authors/Source:** Kitware
+
+**Version:** v1.0
+
+[Download (All OS)](https://data.kitware.com/api/v1/item/6611cf192357cf6b55ca8ad3/download)
 
 ### Motion Detector Model
 
@@ -48,7 +57,7 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 ### Fish Detector
 
-**Description:** A detection model aimed at detecting fish in an image without additional species labels. This is packaged in VIAME by default.
+**Description:** A detection model aimed at detecting fish in an image without additional species labels. This is packaged in VIAME by default. This model majorly targets underwater fish.
 
 **Authors/Source:** Kitware
 

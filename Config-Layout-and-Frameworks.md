@@ -10,6 +10,7 @@ train_reclassifier_*.conf - Train a secondary classifier around detections or tr
 
 train_tracker_*.conf - Train object trackers which link or generate detections across multiple images simultaneously.
 
+train_aug_*.pipe - Pipelines which can be run on inputs to transform either images or detections prior to model training
 
 
 # Runnable Pipelines

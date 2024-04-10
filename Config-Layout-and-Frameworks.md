@@ -12,7 +12,7 @@ train_tracker_*.conf - Train object trackers which link or generate detections a
 
 
 
-# Default Trained Models (Inference)
+# Runnable Pipelines
 
 Files in the configs/pipelines directory have the following layout
 

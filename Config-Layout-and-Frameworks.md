@@ -1,6 +1,6 @@
 # Trainable Configuration Files
 
-Trainable .conf files have the following prefixes:
+Trainable .conf files have the following prefixes which specify what type of model is trained by the config:
 
 train_detector_*.conf - Train object detectors which put boxes or polygon around specific objects within an image.
 
@@ -10,8 +10,25 @@ train_reclassifier_*.conf - Train a secondary classifier around detections or tr
 
 train_tracker_*.conf - Train object trackers which link or generate detections across multiple images simultaneously.
 
-train_aug_*.pipe - Pipelines which can be run on inputs to transform either images or detections prior to model training
+These prefix are then followed by the software framework used to generate the model. Examples include:
 
+*_mmdet_*: Train models using the mmdetection (mmdet) open-source project
+
+*_netharn_*: Train models using mmdet architecture specification but in a custom train loop with a few additions (early stopping, fusion, final evaluation)
+
+*_darknet_*: Train models using the darknet implementation of YOLO
+
+*_tensorflow_*:  Train models using Google's TensorFlow (TF) framework
+
+Lastly, is the model architecture being trained, some (in-exhaustive) examples being:
+
+_enet.conf or _efficientnetv2.conf: EfficientNetV2
+
+_resnextXX.conf: ResNeXT50, 101 or the like
+
+_casacde.conf: Cascade R-CNN
+
+There are also certain pipelines which can be used to format or augment data prior to model training with the prefix train_aug_*.pipe
 
 # Runnable Pipelines
 

@@ -43,6 +43,10 @@ _detector_fish_without_motion_800_ - Same as above just with 800x800 sub-samplin
 
 _detector_fish_without_motion_1920_ - Same as above just with 1920x1920 sub-sampling
 
+**Training Data:** FishTrack23 dataset
+
+**Architectures/Frameworks:** Mixed
+
 **Authors/Source:** Kitware
 
 **Version:** v1.0

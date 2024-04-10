@@ -2,31 +2,31 @@
 
 Trainable .conf files have the following prefixes which specify what type of model is trained by the config:
 
-train_detector_*.conf - Train object detectors which put boxes or polygon around specific objects within an image.
+_train_detector_*.conf_ - Train object detectors which put boxes or polygon around specific objects within an image.
 
-train_frame_classifier_*.conf - Train frame classifiers with outputs covering just an entire image.
+_train_frame_classifier_*.conf_ - Train frame classifiers with outputs covering just an entire image.
 
-train_reclassifier_*.conf - Train a secondary classifier around detections or tracks for identifying a species label or a property about the object. Generally makes use of a pre-trained detector or tracker, but doesn't necessarily need to.
+_train_reclassifier_*.conf_ - Train a secondary classifier around detections or tracks for identifying a species label or a property about the object. Generally makes use of a pre-trained detector or tracker, but doesn't necessarily need to.
 
-train_tracker_*.conf - Train object trackers which link or generate detections across multiple images simultaneously.
+_train_tracker_*.conf_ - Train object trackers which link or generate detections across multiple images simultaneously.
 
 These prefix are then followed by the software framework used to generate the model. Examples include:
 
-*_mmdet_*: Train models using the mmdetection (mmdet) open-source project
+_*_mmdet_*_ - Train models using the mmdetection (mmdet) open-source project
 
-*_netharn_*: Train models using mmdet architecture specification but in a custom train loop with a few additions (early stopping, fusion, final evaluation)
+_*_netharn_*_ - Train models using mmdet architecture specification but in a custom train loop with a few additions (early stopping, fusion, final evaluation)
 
-*_darknet_*: Train models using the darknet implementation of YOLO
+_*_darknet_*_ - Train models using the darknet implementation of YOLO
 
-*_tensorflow_*:  Train models using Google's TensorFlow (TF) framework
+_*_tensorflow_*_ -  Train models using Google's TensorFlow (TF) framework
 
 Lastly, is the model architecture being trained, some (in-exhaustive) examples being:
 
-_enet.conf or _efficientnetv2.conf: EfficientNetV2
+__enet.conf_ or __efficientnetv2.conf_ - EfficientNetV2
 
-_resnextXX.conf: ResNeXT50, 101 or the like
+__resnextXX.conf_ - ResNeXT50, 101 or the like
 
-_casacde.conf: Cascade R-CNN
+__casacde.conf_ - Cascade R-CNN
 
 There are also certain pipelines which can be used to format or augment data prior to model training with the prefix train_aug_*.pipe
 

@@ -33,7 +33,12 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 ### Additional Fish Detection Models
 
-**Description:** Additional models which just fish within an image (as single class detectors), including models which use or don't use motion information, and slower fusion models. These model majorly targets underwater fish. This contains models beyond the single default fish detector within VIAME.
+**Description:** Additional models which just fish within an image (as single class detectors), including models which use or don't use motion information, and slower fusion models. These model majorly targets underwater fish. This contains models beyond the single default fish detector within VIAME, including:
+
+detector_fish_with_motion_1080 - Detect fish across across automatically computed greyscale and motion channel inputs at 1080x1080 fixed reslution
+detector_fish_without_motion_640 - Detect fish in RGB imagery subdividing the image into 640x640 segments (and also processing the full image resampled to 640x640 and processing that, then running non-max suppression on the output)
+detector_fish_without_motion_800 - Same as above just with 800x800 sub-sampling
+detector_fish_without_motion_800 - Same as above just with 1920x1920 sub-sampling
 
 **Authors/Source:** Kitware
 
@@ -101,7 +106,7 @@ This list contains models people have developed for specific domains and target 
 
 ### EM Tuna Detectors
 
-**Description:** Detects tuna and tuna heads/tails from public electronic monitoring data (FishNet)
+**Description:** Detects tuna and tuna heads/tails from public electronic monitoring data (FishNet) above water, from cameras on fishing vessels
 
 **Species:** 
 

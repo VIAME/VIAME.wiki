@@ -43,6 +43,8 @@ _detector_fish_without_motion_800_ - Same as above just with 800x800 sub-samplin
 
 _detector_fish_without_motion_1920_ - Same as above just with 1920x1920 sub-sampling
 
+_detector_fish_fusion_ - Runs 3 of the above the detectors and combines the output
+
 **Training Data:** FishTrack23 dataset
 
 **Architectures/Frameworks:** Mixed

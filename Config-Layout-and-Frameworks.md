@@ -34,24 +34,24 @@ There are also certain pipelines which can be used to format or augment data pri
 
 Files in the configs/pipelines directory have the following layout
 
-common\_*.pipe - Short pipeline sub-components included by more than at least 2 other pipelines
+_common\_*.pipe_ - Short pipeline sub-components included by more than at least 2 other pipelines
 
-convert\_*.pipe - Converts between detection or tracking file formats
+_convert\_*.pipe_ - Converts between detection or tracking file formats
 
-detector\_*.pipe - Runs a pre-trained object detector on images or video
+_detector\_*.pipe_ - Runs a pre-trained object detector on images or video
 
-tracker\_*.pipe - Runs a pre-trained object tracker on images or video
+_tracker\_*.pipe_ - Runs a pre-trained object tracker on images or video
 
-filter\_*.pipe - Transforms images, e.g. running image enhancement or compression
+_filter\_*.pipe_ - Transforms images, e.g. running image enhancement or compression
 
-frame_classifier\_*.pipe - Runs a pre-trained frame classifier on images or video
+_frame_classifier\_*.pipe_ - Runs a pre-trained frame classifier on images or video
 
-index\_*.pipe - Runs detectors and also databases for storing object detections, tracks, or descriptors
+_index\_*.pipe_ - Runs detectors and also databases for storing object detections, tracks, or descriptors
 
-measurement\_*.pipe - Runs detectors or trackers, and also nodes for measuring objects via stereo or monocular systems
+_measurement\_*.pipe_ - Runs detectors or trackers, and also nodes for measuring objects via stereo or monocular systems
 
-transcode\_*.pipe - Transcode video from one format to another, e.g. run compression or enhancement
+_transcode\_*.pipe_ - Transcode video from one format to another, e.g. run compression or enhancement
 
-utility\_*.pipe - Assorted utility pipelines to assist with annotation generation in interfaces
+_utility\_*.pipe_ - Assorted utility pipelines to assist with annotation generation in interfaces
 
 

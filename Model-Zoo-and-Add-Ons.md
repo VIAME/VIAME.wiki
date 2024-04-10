@@ -41,7 +41,7 @@ _detector_fish_without_motion_640_ - Detect fish in RGB imagery subdividing the 
 
 _detector_fish_without_motion_800_ - Same as above just with 800x800 sub-sampling
 
-_detector_fish_without_motion_800_ - Same as above just with 1920x1920 sub-sampling
+_detector_fish_without_motion_1920_ - Same as above just with 1920x1920 sub-sampling
 
 **Authors/Source:** Kitware
 

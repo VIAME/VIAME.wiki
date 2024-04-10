@@ -71,7 +71,7 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Training Data:** FishTrack23 dataset
 
-**Architectures/Frameworks:** NetHarn, MMDetection / Cascade R-CNN
+**Architectures/Frameworks:** NetHarn / MMDetection / Cascade R-CNN
 
 **Version:** v1.6
 

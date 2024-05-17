@@ -186,6 +186,6 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v2.4.3
 
-[Download (All OS) v2.5](https://viame.kitware.com/api/v1/item/664779004129ac7af152ccb4/download)
+[Download (All OS) v2.5](https://viame.kitware.com/api/v1/item/6647825cce44e22dbc79faa9/download)
 
 [Download (All OS) v2.4](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download)

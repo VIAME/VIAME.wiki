@@ -19,8 +19,8 @@ Custom installations of VIAME are usually developed for a specific groups needs,
 **Description:** This version has certain Win32 GUI aspects enabled so that it can run in Windows Server powershell only.
 
 **Downloads:** <br>
-[Windows 7/8/10, GPU Enabled (.zip)](https://data.kitware.com/api/v1/item/66d5400c9eee4150438e255a/download) <br>
-[Windows 7/8/10, CPU Only (.zip)](https://data.kitware.com/api/v1/item/66d53f6b9eee4150438e2549/download)
+[Windows 7/8/10, v0.20.4, GPU Enabled (.zip)](https://data.kitware.com/api/v1/item/66d5400c9eee4150438e255a/download) <br>
+[Windows 7/8/10, v0.20.4, CPU Only (.zip)](https://data.kitware.com/api/v1/item/66d53f6b9eee4150438e2549/download)
 
 ## Previous VIAME Versions
 

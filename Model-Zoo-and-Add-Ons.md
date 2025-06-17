@@ -133,9 +133,9 @@ This list contains models people have developed for specific domains and target 
 
 **Authors:** Kitware, Coonamesett Farm Foundation, NOAA NEFSC
 
-**Version:** v2.2
+**Version:** v2.3
 
-[Download (Linux)](https://viame.kitware.com/api/v1/item/645a7f6d4c19222431de7953/download)
+[Download (Linux)](https://viame.kitware.com/api/v1/file/6850e1943b1f35483497dd53/download)
 
 
 ### MOUSS Deep 7 Bottomfish Models

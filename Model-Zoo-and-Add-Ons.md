@@ -135,7 +135,7 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v2.4
 
-[Download (Linux)](https://data.kitware.com/api/v1/item/685daaa73034b866be043af2/download)
+[Download (Linux)](https://viame.kitware.com/girder/api/v1/file/685eecb7a2df48d3c1ae8bfb/download)
 
 
 ### MOUSS Deep 7 Bottomfish Models

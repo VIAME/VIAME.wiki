@@ -11,7 +11,7 @@ Custom installations of VIAME are usually developed for a specific groups needs,
 **Downloads:** <br>
 [Windows 7/8/10, v0.14.0, GPU Enabled (.zip)](https://viame.kitware.com/api/v1/file/683e66589764238201cd8b67/download) <br>
 [Windows 7/8/10, v0.14.0, CPU Only (.zip)](https://viame.kitware.com/api/v1/file/683e64f82645589ade50b35b/download) <br>
-[CentOS 7, v0.14.0, GPU Enabled (.tar.gz)](hhttps://viame.kitware.com/api/v1/file/683e651b65acc8a1bccd0841/download) <br>
+[CentOS 7, v0.14.0, GPU Enabled (.tar.gz)](https://viame.kitware.com/api/v1/file/683e651b65acc8a1bccd0841/download) <br>
 [Generic Linux, v0.14.0, GPU Enabled (.tar.gz)](https://viame.kitware.com/api/v1/file/683e64e5423f619c18e13982/download)
 
 ### Windows CLI

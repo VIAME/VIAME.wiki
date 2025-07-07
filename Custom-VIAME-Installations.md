@@ -22,7 +22,7 @@ Custom installations of VIAME are usually developed for a specific groups needs,
 [Windows 7/8/10, v0.20.4, GPU Enabled (.zip)](https://data.kitware.com/api/v1/item/66d5400c9eee4150438e255a/download) <br>
 [Windows 7/8/10, v0.20.4, CPU Only (.zip)](https://data.kitware.com/api/v1/item/66d53f6b9eee4150438e2549/download)
 
-## Previous VIAME Versions
+### Previous VIAME Versions
 
 Older versions of VIAME standard installs, generally provided for debugging purposes.
 

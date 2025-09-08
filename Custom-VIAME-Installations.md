@@ -6,7 +6,7 @@ Custom installations of VIAME are usually developed for a specific groups needs,
 
 ### SEAL GUI Desktop
 
-**Description:** The SEAL package contains a build of VIAME algorithms with the SEAL Graphical User Interface, targetting multi-modal annotations across optical, infrared, and ultraviolet aligned video cameras. It currently ships with a fixed (older) version of the algorithms within VIAME.
+**Description:** The SEAL package contains a build of VIAME algorithms with the SEAL Graphical User Interface, targetting multi-modal annotations across optical, infrared, and ultraviolet aligned video cameras. Multiple versions are provided.
 
 **Downloads:** <br>
 [Windows, v0.21.3, GPU Enabled (.zip)](https://drive.google.com/file/d/1lZZiAB49tbz_J6P4gsdiAmB9MJdNH1BX/view?usp=sharing) <br>

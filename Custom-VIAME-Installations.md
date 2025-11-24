@@ -10,6 +10,7 @@ Custom installations of VIAME are usually developed for a specific groups needs,
 
 **Downloads:** <br>
 [Windows, v0.21.3, GPU Enabled (.zip)](https://drive.google.com/file/d/1lZZiAB49tbz_J6P4gsdiAmB9MJdNH1BX/view?usp=sharing) <br>
+
 [Windows, v0.14.0, GPU Enabled (.zip)](https://viame.kitware.com/api/v1/file/683e66589764238201cd8b67/download) <br>
 [Windows, v0.14.0, CPU Only (.zip)](https://viame.kitware.com/api/v1/file/683e64f82645589ade50b35b/download) <br>
 [CentOS 7, v0.14.0, GPU Enabled (.tar.gz)](https://viame.kitware.com/api/v1/file/683e651b65acc8a1bccd0841/download) <br>
@@ -20,8 +21,8 @@ Custom installations of VIAME are usually developed for a specific groups needs,
 **Description:** This version has certain Win32 GUI aspects disabled so that it can run in Windows Server powershell only.
 
 **Downloads:** <br>
-[Windows, v0.20.4, GPU Enabled (.zip)](https://data.kitware.com/api/v1/item/66d5400c9eee4150438e255a/download) <br>
-[Windows, v0.20.4, CPU Only (.zip)](https://data.kitware.com/api/v1/item/66d53f6b9eee4150438e2549/download)
+[Windows, v0.20.4, GPU Enabled (.zip)](https://viame.kitware.com/api/v1/file/69243f4c33fb526d2d7f6cc0/download) <br>
+[Windows, v0.20.4, CPU Only (.zip)](https://viame.kitware.com/api/v1/file/69243e178f67b4158bc7dd3c/download)
 
 ### Previous VIAME Versions
 

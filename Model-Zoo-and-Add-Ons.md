@@ -27,6 +27,8 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Authors/Source:** Models by Meta (VIAME wrappers by Kitware)
 
+**License:** Custom, see inside of distribution or on [SAM3 github](https://github.com/facebookresearch/sam3/blob/main/LICENSE)
+
 **Version:** v1.0
 
 [Download (All OS)](https://viame.kitware.com/api/v1/item/69bd1166dc8332f478b44be1/download)

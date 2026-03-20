@@ -47,17 +47,20 @@ Generic add-ons provide additional functionality that are not present in the bas
 [Download (Linux)](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
 
 
-### Additional YOLO Architectures
+### Community Fish Detection Models
 
-**Description:** Additional YOLO architectures for model training
+**Description:** Additional fish detection models trained for the (community fish detection)[https://github.com/filippovarini/community-fish-detector] project on an aggregate of many fish projects
 
-**Architectures/Frameworks:** Darknet / YOLO-v4, YOLO-v4-csp, YOLO-v7-s
+**Architectures/Frameworks:** PyTorch, Ultralytics-YOLO
 
-**Authors/Source:** Darknet (Alexey B fork)
+**Authors/Source:** Filippo Varini, Dan Morris
+
+**License:** See (Ultralytics Repo)[https://github.com/ultralytics/ultralytics/blob/main/LICENSE] and included which has some restrictions against commercial use
 
 **Version:** v1.0
 
-[Download (All OS)](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
+[Download (All OS)](https://data.kitware.com/api/v1/item/6611cf192357cf6b55ca8ad3/download)
+
 
 ### Additional Fish Detection Models
 
@@ -83,6 +86,7 @@ _detector_fish_fusion_ - Runs 3 of the above the detectors and combines the outp
 
 [Download (All OS)](https://data.kitware.com/api/v1/item/6611cf192357cf6b55ca8ad3/download)
 
+
 ### Motion Detector Model
 
 **Description:** A model aimed at detecting just moving objects within a scene
@@ -93,9 +97,24 @@ _detector_fish_fusion_ - Runs 3 of the above the detectors and combines the outp
 
 [Download (All OS)](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
 
+
+### Additional Darknet YOLO Architectures
+
+**Description:** Additional YOLO architectures for model training using the older darknet framework
+
+**Architectures/Frameworks:** Darknet / YOLO-v4, YOLO-v4-csp, YOLO-v7-s
+
+**Authors/Source:** Darknet (Alexey B fork)
+
+**Version:** v1.0
+
+[Download (All OS)](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
+
+
 ## Default Models
 
 Default models are included in the base install of VIAME, but are relisted on this page for visibility and for potential download outside of a full VIAME installation.
+
 
 ### Fish Detector
 
@@ -110,6 +129,7 @@ Default models are included in the base install of VIAME, but are relisted on th
 **Version:** v1.6
 
 [Download (All OS)](https://data.kitware.com/api/v1/item/660a2e5aaa5c8de3874c4160/download)
+
 
 ### Generic Object Detector
 
@@ -127,6 +147,7 @@ Default models are included in the base install of VIAME, but are relisted on th
 ## Problem-Specific Models
 
 This list contains models people have developed for specific domains and target species. They are not packaged within the VIAME base installers.
+
 
 ### Arctic Seals
 
@@ -152,6 +173,7 @@ This list contains models people have developed for specific domains and target 
 **Version:** v1.0
 
 [Download (All OS)](https://viame.kitware.com/api/v1/item/627b326cc4da86e2cd3abb5b/download)
+
 
 ### HabCam Models
 
@@ -190,6 +212,7 @@ This list contains models people have developed for specific domains and target 
 **Version:** v1.1
 
 [Download (All OS)](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
+
 
 ### Sea Lion Models
 

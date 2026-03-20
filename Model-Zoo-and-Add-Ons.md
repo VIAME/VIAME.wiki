@@ -2,15 +2,17 @@
 
 To install models or add-ons, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folder structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged. Some models are specific to a certain operating system (OS), while others can be used on any OS.
 
+
 ## Generic Add-Ons
 
 Generic add-ons provide additional functionality that are not present in the base installation of VIAME, but can be applied to wider number of problems and are not targeting a single domain.
+
 
 ### SAM2 Auto and Interactive Segmentation Models
 
 **Description:** Configuration files for automatic segmentation (for new problems or converting boxes to masks)
 
-**Architectures/Frameworks:** pytorch, sam3
+**Architectures/Frameworks:** PyTorch, SAM2
 
 **Authors/Source:** Models by Meta (VIAME wrappers by Kitware)
 
@@ -23,7 +25,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Description:** Vision language models useful for performing text queries for segmentation
 
-**Architectures/Frameworks:** pytorch, sam3
+**Architectures/Frameworks:** PyTorch, SAM3
 
 **Authors/Source:** Models by Meta (VIAME wrappers by Kitware)
 
@@ -55,7 +57,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Authors/Source:** Filippo Varini, Dan Morris
 
-**License:** See (Ultralytics Repo)[https://github.com/ultralytics/ultralytics/blob/main/LICENSE] and included which has some restrictions against commercial use
+**License:** See [Ultralytics Repo](https://github.com/ultralytics/ultralytics/blob/main/LICENSE) and included which has some restrictions against commercial use
 
 **Version:** v1.0
 

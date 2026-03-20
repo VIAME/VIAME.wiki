@@ -6,6 +6,32 @@ To install models or add-ons, extract them (from .zip or .tar.gz), then copy the
 
 Generic add-ons provide additional functionality that are not present in the base installation of VIAME, but can be applied to wider number of problems and are not targeting a single domain.
 
+### SAM2 Auto and Interactive Segmentation Models
+
+**Description:** Configuration files for automatic segmentation (for new problems or converting boxes to masks)
+
+**Architectures/Frameworks:** pytorch, sam3
+
+**Authors/Source:** Models by Meta (VIAME wrappers by Kitware)
+
+**Version:** v1.0
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/69bd138fdc8332f478b44be4/download)
+
+
+### SAM3 Text Query Segmentation Models
+
+**Description:** Vision language models useful for performing text queries for segmentation
+
+**Architectures/Frameworks:** pytorch, sam3
+
+**Authors/Source:** Models by Meta (VIAME wrappers by Kitware)
+
+**Version:** v1.0
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/69bd1166dc8332f478b44be1/download)
+
+
 ### ConvNext Low-Shot Models
 
 **Description:** Training configs useful for generating models with less training data than normal

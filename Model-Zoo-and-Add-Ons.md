@@ -51,7 +51,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 ### Community Fish Detection Models
 
-**Description:** Additional fish detection models trained for the (community fish detection)[https://github.com/filippovarini/community-fish-detector] project on an aggregate of many fish projects
+**Description:** Additional fish detection models trained for the [community fish detection](https://github.com/filippovarini/community-fish-detector) project on an aggregate of many fish projects
 
 **Architectures/Frameworks:** PyTorch, Ultralytics-YOLO
 

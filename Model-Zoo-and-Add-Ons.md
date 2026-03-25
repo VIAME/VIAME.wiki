@@ -16,9 +16,9 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Authors/Source:** Models by Meta (VIAME wrappers by Kitware)
 
-**Version:** v1.0
+**Version:** v1.1
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/69bd138fdc8332f478b44be4/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/69c42957dc8332f478b60389/download)
 
 
 ### SAM3 Text Query Segmentation Models
@@ -31,9 +31,9 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **License:** Custom, see inside of distribution or on [SAM3 github](https://github.com/facebookresearch/sam3/blob/main/LICENSE)
 
-**Version:** v1.0
+**Version:** v1.1
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/69bd1166dc8332f478b44be1/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/69c42a6bdc8332f478b603cc/download)
 
 
 ### ConvNext Low-Shot Models

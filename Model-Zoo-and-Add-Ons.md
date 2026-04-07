@@ -14,7 +14,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Architectures/Frameworks:** PyTorch, SAM2
 
-**Authors/Source:** Models by Meta (VIAME wrappers by Kitware)
+**Authors/Source:** Models by Meta, VIAME wrappers by Kitware
 
 **Version:** v1.1
 
@@ -27,7 +27,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Architectures/Frameworks:** PyTorch, SAM3
 
-**Authors/Source:** Models by Meta (VIAME wrappers by Kitware)
+**Authors/Source:** Models by Meta, VIAME wrappers by Kitware
 
 **License:** Custom, see inside of distribution or on [SAM3 github](https://github.com/facebookresearch/sam3/blob/main/LICENSE)
 
@@ -63,20 +63,6 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 [Download (All OS)](https://data.kitware.com/api/v1/item/6611cf192357cf6b55ca8ad3/download)
 
-
-### Additional Fish Detection Models
-
-**Description:** Additional models which just fish within an image (as single class detectors), including models which use or don't use motion information, and slower fusion models. These model majorly targets underwater fish. This contains models beyond the single default fish detector within VIAME, including:
-
-_detector_fish_with_motion_1080_ - Detect fish across across automatically computed greyscale and motion channel inputs at 1080x1080 fixed resolution
-
-_detector_fish_without_motion_640_ - Detect fish in RGB imagery subdividing the image into 640x640 segments (and also processing the full image resampled to 640x640 and processing that, then running non-max suppression on the output)
-
-_detector_fish_without_motion_800_ - Same as above just with 800x800 sub-sampling
-
-_detector_fish_without_motion_1920_ - Same as above just with 1920x1920 sub-sampling
-
-_detector_fish_fusion_ - Runs 3 of the above the detectors and combines the output
 
 **Training Data:** FishTrack23 dataset
 

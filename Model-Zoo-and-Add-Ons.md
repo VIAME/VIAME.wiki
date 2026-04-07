@@ -64,17 +64,6 @@ Generic add-ons provide additional functionality that are not present in the bas
 [Download (All OS)](https://data.kitware.com/api/v1/item/6611cf192357cf6b55ca8ad3/download)
 
 
-**Training Data:** FishTrack23 dataset
-
-**Architectures/Frameworks:** Mixed
-
-**Authors/Source:** Kitware
-
-**Version:** v1.0
-
-[Download (All OS)](https://data.kitware.com/api/v1/item/6611cf192357cf6b55ca8ad3/download)
-
-
 ### Motion Detector Model
 
 **Description:** A model aimed at detecting just moving objects within a scene

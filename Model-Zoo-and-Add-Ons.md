@@ -31,9 +31,9 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **License:** Custom, see inside of distribution or on [SAM3 github](https://github.com/facebookresearch/sam3/blob/main/LICENSE)
 
-**Version:** v3.1
+**Version:** v3.0
 
-[Download (All OS)](https://drive.google.com/file/d/19iQakYMu8hAwzSCXjN0v55kM_kJ8BsAB/view?usp=sharing)
+[Download (All OS)](https://drive.google.com/file/d/1ArXwiVfHjLsRSOyQJqnlP1KeU8FkQnYc/view?usp=sharing)
 
 ### ConvNext Low-Shot Models
 

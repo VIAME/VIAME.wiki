@@ -35,18 +35,6 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 [Download (All OS)](https://drive.google.com/file/d/19dK0bJL53ANVrSVXv2NQaqvEcY17kkHo/view?usp=drive_link)
 
-### ConvNext Low-Shot Models
-
-**Description:** Training configs useful for generating models with less training data than normal
-
-**Architectures/Frameworks:** convnext, mmdetection with custom loss
-
-**Authors/Source:** Kitware, DARPA
-
-**Version:** v1.1
-
-[Download (Linux)](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
-
 
 ### Community Fish Detection Models
 

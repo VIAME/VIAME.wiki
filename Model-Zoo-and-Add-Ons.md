@@ -21,7 +21,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 [Download (All OS)](https://viame.kitware.com/api/v1/item/69c42957dc8332f478b60389/download)
 
 
-### SAM3 Text Query Segmentation Models
+### SAM3 Text Query Segmentation and Tracking Models
 
 **Description:** Vision language models useful for performing text queries for segmentation and tracking
 

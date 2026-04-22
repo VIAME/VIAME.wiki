@@ -62,6 +62,19 @@ Generic add-ons provide additional functionality that are not present in the bas
 [Download (All OS)](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
 
 
+### ConvNext Low-Shot Models
+
+**Description:** Training configs useful for generating models with less training data than normal
+
+**Architectures/Frameworks:** convnext, mmdetection with custom loss
+
+**Authors/Source:** Kitware, DARPA
+
+**Version:** v1.1
+
+[Download (Linux)](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
+
+
 ### Additional Darknet YOLO Architectures
 
 **Description:** Additional YOLO architectures for model training using the older darknet framework

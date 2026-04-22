@@ -23,7 +23,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 ### SAM3 Text Query Segmentation Models
 
-**Description:** Vision language models useful for performing text queries for segmentation
+**Description:** Vision language models useful for performing text queries for segmentation and tracking
 
 **Architectures/Frameworks:** PyTorch, SAM3
 

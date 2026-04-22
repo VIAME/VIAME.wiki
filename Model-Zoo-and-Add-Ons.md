@@ -33,7 +33,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Version:** v1.1
 
-[Download (All OS)](https://drive.google.com/file/d/19dK0bJL53ANVrSVXv2NQaqvEcY17kkHo/view?usp=drive_link)
+[Download (All OS)](https://drive.google.com/file/d/1rY8kbA6kG6AHwqV_coWMWl5bRdlZ6dmD/view?usp=sharing)
 
 
 ### Community Fish Detection Models

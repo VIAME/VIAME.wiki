@@ -14,7 +14,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Architectures/Frameworks:** PyTorch, SAM2
 
-**Authors/Source:** Models by Meta, VIAME wrappers by Kitware
+**Authors/Source:** Model by Meta, VIAME wrappers (+interactive mode) by KW
 
 **Version:** v1.1
 
@@ -27,7 +27,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Architectures/Frameworks:** PyTorch, SAM3
 
-**Authors/Source:** Models by Meta, VIAME wrappers by Kitware
+**Authors/Source:** Model by Meta, VIAME wrappers by Kitware
 
 **License:** Custom, see inside of distribution or on [SAM3 github](https://github.com/facebookresearch/sam3/blob/main/LICENSE)
 

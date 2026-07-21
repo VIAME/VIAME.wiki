@@ -126,6 +126,34 @@ Default models are included in the base install of VIAME, but are relisted on th
 This list contains models people have developed for specific domains and target species. They are not packaged within the VIAME base installers.
 
 
+### Sea Lion Models
+
+**Description:** Detects sea lions from high resolution aerial surveys
+
+**Species:** Steller Sea Lions, Fur Seals
+
+**Authors:** Kitware, NOAA AKFSC MML
+
+**Version:** v3.1
+
+[Download (All OS)](https://viame.kitware.com/api/v1/file/6a5f7d248e0168a9b636c4bc/download)
+
+
+### SEFSC 100-200 Class Fish Models
+
+**Description:** Detects, tracks, and classifies a large number (~140) of fish species, mostly in the Gulf of Mexico
+
+**Species:** Multiple
+
+**Authors:** NOAA SEFSC, Kitware
+
+**Version:** v2.5.6
+
+[Download (All OS) v2.5.6](https://viame.kitware.com/api/v1/item/69f0e2f521b2f31e1c6bfbd4/download)
+
+[Download (All OS) v2.4.3](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download)
+
+
 ### Arctic Seals
 
 **Description:** YOLO models for detecting seals in the Arctic
@@ -189,31 +217,3 @@ This list contains models people have developed for specific domains and target 
 **Version:** v1.1
 
 [Download (All OS)](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
-
-
-### Sea Lion Models
-
-**Description:** Detects sea lions from high resolution aerial surveys
-
-**Species:** Steller Sea Lions, Fur Seals
-
-**Authors:** NOAA AKFSC MML
-
-**Version:** v2.11
-
-[Download (All OS)](https://viame.kitware.com/api/v1/item/64e391660ee78064c384dbb9/download)
-
-
-### SEFSC 100-200 Class Fish Models
-
-**Description:** Detects, tracks, and classifies a large number (~140) of fish species, mostly in the Gulf of Mexico
-
-**Species:** Multiple
-
-**Authors:** NOAA SEFSC, Kitware
-
-**Version:** v2.5.6
-
-[Download (All OS) v2.5.6](https://viame.kitware.com/api/v1/item/69f0e2f521b2f31e1c6bfbd4/download)
-
-[Download (All OS) v2.4.3](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download)

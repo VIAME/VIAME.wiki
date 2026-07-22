@@ -23,7 +23,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 ### SAM3 Text Query Segmentation and Tracking Models
 
-**Description:** Vision language models useful for performing text queries for segmentation and tracking
+**Description:** Vision language models useful for performing text queries for segmentation and tracking. Additional contains high-level fish and animal kingdom detectors. 
 
 **Architectures/Frameworks:** PyTorch, SAM3
 
@@ -33,7 +33,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Version:** v1.1
 
-[Download (All OS)](https://drive.google.com/file/d/1rY8kbA6kG6AHwqV_coWMWl5bRdlZ6dmD/view?usp=sharing)
+[Download (All OS)](https://drive.google.com/file/d/1Oe-2xvuPsbPiySUn4etkvI0Na5RNjkAf/view?usp=drive_link)
 
 
 ### Community Fish Detection Models

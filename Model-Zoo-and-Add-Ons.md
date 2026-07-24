@@ -3,6 +3,39 @@
 To install models or add-ons, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folder structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged. Some models are specific to a certain operating system (OS), while others can be used on any OS.
 
 
+## Default Models
+
+Default models are included in the base install of VIAME, but are relisted on this page for download outside of a full VIAME installation.
+
+
+### Fish Detector
+
+**Description:** A detection and tracking model aimed at detecting fish in video without additional species labels. This is packaged in VIAME by default. This model majorly targets underwater fish from roughly stationary cameras, and uses motion in conjunction with input pixels.
+
+**Authors/Source:** Kitware
+
+**Training Data:** FishTrack23 dataset
+
+**Architectures/Frameworks:** RF-DETR (Custom Resolution)
+
+**Version:** v2.0
+
+[Download (All OS)](https://viame.kitware.com/api/v1/file/6a62de228e0168a9b6370064/download)
+
+
+### Generic Object Detector
+
+**Description:** A detection model aimed at putting boxes around arbitrary objects in the scene without any additional labels. This is packaged in VIAME by default.
+
+**Authors/Source:** Kitware
+
+**Architectures/Frameworks:** Darknet / YOLOv4-CSP
+
+**Version:** v1.5
+
+[Download (All OS)](https://data.kitware.com/api/v1/item/626e05b54acac99f425acc46/download)
+
+
 ## Generic Add-Ons
 
 Generic add-ons provide additional functionality that are not present in the base installation of VIAME, but can be applied to wider number of problems and are not targeting a single domain.
@@ -86,39 +119,6 @@ Generic add-ons provide additional functionality that are not present in the bas
 **Version:** v1.0
 
 [Download (All OS)](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
-
-
-## Default Models
-
-Default models are included in the base install of VIAME, but are relisted on this page for visibility and for potential download outside of a full VIAME installation.
-
-
-### Fish Detector
-
-**Description:** A detection model aimed at detecting fish in an image without additional species labels. This is packaged in VIAME by default. This model majorly targets underwater fish.
-
-**Authors/Source:** Kitware
-
-**Training Data:** FishTrack23 dataset
-
-**Architectures/Frameworks:** NetHarn / MMDetection / Cascade R-CNN
-
-**Version:** v1.6
-
-[Download (All OS)](https://data.kitware.com/api/v1/item/660a2e5aaa5c8de3874c4160/download)
-
-
-### Generic Object Detector
-
-**Description:** A detection model aimed at putting boxes around arbitrary objects in the scene without any additional labels. This is packaged in VIAME by default.
-
-**Authors/Source:** Kitware
-
-**Architectures/Frameworks:** Darknet / YOLOv4-CSP
-
-**Version:** v1.5
-
-[Download (All OS)](https://data.kitware.com/api/v1/item/626e05b54acac99f425acc46/download)
 
 
 ## Problem-Specific Models

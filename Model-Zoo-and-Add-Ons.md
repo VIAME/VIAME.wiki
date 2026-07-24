@@ -1,11 +1,11 @@
 ## Installation Instructions
 
-To install models or add-ons, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folder structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged. Some models are specific to a certain operating system (OS), while others can be used on any OS.
+To install models or add-ons on the Desktop version, extract them (from .zip or .tar.gz), then copy them into an existing VIAME installation folder. Folder structure should match. For example, if the add-on packages contains a 'configs' folder, and the main installation also contains a 'configs' folder, they should just be merged. Some models are specific to a certain operating system (OS), while others can be used on any OS.
 
 
 ## Default Models
 
-Default models are included in the base install of VIAME, but are relisted on this page for download outside of a full VIAME installation.
+Default models are included in the base install of VIAME, but are relisted on this page for download outside of a full installation.
 
 
 ### Fish Detector

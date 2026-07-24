@@ -84,17 +84,6 @@ Generic add-ons provide additional functionality that are not present in the bas
 [Download (All OS)](https://data.kitware.com/api/v1/item/6611cf192357cf6b55ca8ad3/download)
 
 
-### Motion Detector Model
-
-**Description:** A model aimed at detecting just moving objects within a scene
-
-**Authors/Source:** Kitware
-
-**Version:** v1.0
-
-[Download (All OS)](https://viame.kitware.com/api/v1/item/627b326fea630db5587b577b/download)
-
-
 ### ConvNext Low-Shot Models
 
 **Description:** Training configs useful for generating models with less training data than normal

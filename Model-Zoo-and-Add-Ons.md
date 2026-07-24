@@ -123,7 +123,7 @@ This list contains models people have developed for specific domains and target 
 
 **Authors:** Kitware, NOAA AKFSC MML
 
-**Version:** v3.1
+**Version:** v3.2
 
 [Download (All OS)](https://viame.kitware.com/api/v1/file/6a6387e9bc0a57110860881b/download)
 

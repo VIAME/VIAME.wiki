@@ -16,7 +16,7 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Training Data:** FishTrack23 dataset
 
-**Architectures/Frameworks:** RF-DETR
+**Architectures/Frameworks:** PyTorch, RF-DETR
 
 **Version:** v2.0
 

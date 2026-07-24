@@ -25,7 +25,7 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 ### Generic Object Detector
 
-**Description:** A detection model aimed at putting boxes around arbitrary objects in the scene without any additional labels. Only a 1-class generic_object_proposal label is output.
+**Description:** A detection model aimed at putting boxes around arbitrary objects in the scene without any additional labels. Only a 1-class 'Generic Object Proposal' label is output.
 
 **Authors/Source:** Kitware
 

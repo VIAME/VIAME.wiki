@@ -125,7 +125,7 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v3.1
 
-[Download (All OS)](https://viame.kitware.com/api/v1/file/6a5f7d248e0168a9b636c4bc/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/file/6a6387e9bc0a57110860881b/download)
 
 
 ### SEFSC 100-200 Class Fish Models

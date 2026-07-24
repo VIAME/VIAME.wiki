@@ -8,15 +8,15 @@ To install models or add-ons on the Desktop version, extract them (from .zip or 
 Default models are included in the base install of VIAME, but are relisted on this page for download outside of a full installation.
 
 
-### Fish Detector
+### Fish Detector and Tracker
 
-**Description:** A detection and tracking model aimed at detecting fish in video without additional species labels. This is packaged in VIAME by default. This model majorly targets underwater fish from roughly stationary cameras, and uses motion in conjunction with input pixels.
+**Description:** A detection and tracking model aimed at detecting fish in video without additional species labels. This is packaged in VIAME by default. This model majorly targets underwater fish from roughly stationary video cameras, and uses motion in conjunction with input pixels.
 
 **Authors/Source:** Kitware
 
 **Training Data:** FishTrack23 dataset
 
-**Architectures/Frameworks:** RF-DETR (Custom Resolution)
+**Architectures/Frameworks:** RF-DETR
 
 **Version:** v2.0
 
@@ -25,7 +25,7 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 ### Generic Object Detector
 
-**Description:** A detection model aimed at putting boxes around arbitrary objects in the scene without any additional labels. This is packaged in VIAME by default.
+**Description:** A detection model aimed at putting boxes around arbitrary objects in the scene without any additional labels. Only a 1-class generic_object_proposal label is output.
 
 **Authors/Source:** Kitware
 

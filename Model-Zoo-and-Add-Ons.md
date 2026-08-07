@@ -18,12 +18,12 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Architectures/Frameworks:** PyTorch, RF-DETR
 
-**Version:** v2.0
+**Version:** v2.1
 
-[Download (All OS)](https://viame.kitware.com/api/v1/file/6a62de228e0168a9b6370064/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6a75367956d7c3abbe88932b/download)
 
 
-### Generic Object Detector
+### Generic Object Proposer
 
 **Description:** A detection model aimed at putting boxes around arbitrary objects in the scene without any additional labels. Only a 1-class 'Generic Object Proposal' label is output.
 
@@ -31,12 +31,12 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Architectures/Frameworks:** Darknet / YOLOv4-CSP
 
-**Version:** v1.5
+**Version:** v2.0
 
-[Download (All OS)](https://data.kitware.com/api/v1/item/626e05b54acac99f425acc46/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6a76362456d7c3abbe88fd9a/download)
 
 
-## Generic Add-Ons
+## Additional Generic Add-Ons
 
 Generic add-ons provide additional functionality that are not present in the base installation of VIAME, but can be applied to wider number of problems and are not targeting a single domain.
 
@@ -73,15 +73,15 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Description:** Additional fish detection models trained for the [community fish detection](https://github.com/filippovarini/community-fish-detector) project on an aggregate of many fish projects
 
-**Architectures/Frameworks:** PyTorch, Ultralytics-YOLO
+**Architectures/Frameworks:** PyTorch, RF-DETR, Ultralytics-YOLO
 
-**Authors/Source:** Filippo Varini, Dan Morris
+**Authors/Source:** Filippo Varini, Dan Morris, Sonny Burniston, Oceane Boulais, Kevin Barnard, Laura Chrobak, Alexander Merdian-Tarko, Devi Ayyagari, Mona Dhiflaoui, Joshua Chen, Gerard Calvo Bartra
 
 **License:** See [Ultralytics Repo](https://github.com/ultralytics/ultralytics/blob/main/LICENSE) and included which has some restrictions against commercial use
 
 **Version:** v1.0
 
-[Download (All OS)](https://data.kitware.com/api/v1/item/6611cf192357cf6b55ca8ad3/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6a7536765584f7704ef009b6/download)
 
 
 ### ConvNext Low-Shot Models

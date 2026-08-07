@@ -29,7 +29,7 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Authors/Source:** Kitware
 
-**Architectures/Frameworks:** Darknet / YOLOv4-CSP
+**Architectures/Frameworks:** PyTorch, RF-DETR
 
 **Version:** v2.0
 

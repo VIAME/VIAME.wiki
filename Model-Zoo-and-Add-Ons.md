@@ -10,9 +10,9 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 ### Fish Detector and Tracker
 
-**Description:** A detection and tracking model aimed at detecting fish in video without additional species labels. This is packaged in VIAME by default. This model majorly targets underwater fish from roughly stationary video cameras, and uses motion in conjunction with input pixels.
+**Description:** A detection and tracking model aimed at detecting fish in video without additional species labels. This is packaged in VIAME by default. This model majorly targets underwater fish from roughly stationary video cameras, and optionally uses motion in conjunction with input pixels. Both motion and single frame detectors are released in the package. Simultaneously, there are both box and segmentation models.
 
-**Authors/Source:** Kitware
+**Authors/Source:** Matt Dawkins, Kitware
 
 **Training Data:** FishTrack23 dataset
 

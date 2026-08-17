@@ -128,19 +128,19 @@ This list contains models people have developed for specific domains and target 
 [Download (All OS)](https://viame.kitware.com/api/v1/file/6a6387e9bc0a57110860881b/download)
 
 
-### SEFSC 100-200 Class Fish Models
+### Gulf Fish Identification Track (GFIT) Fish Tracking and Classifiers
 
-**Description:** Detects, tracks, and classifies a large number (~140) of fish species, mostly in the Gulf of Mexico
+**Description:** Detects, tracks, and classifies a large number (~150) of fish species, mostly in the Gulf of Mexico
 
 **Species:** Multiple
 
 **Authors:** NOAA SEFSC, Kitware
 
-**Version:** v2.5.6
+**Version:** v3.0
 
-[Download (All OS) v2.5.6](https://viame.kitware.com/api/v1/item/69f0e2f521b2f31e1c6bfbd4/download)
+[Download (All OS) v3.0](https://viame.kitware.com/api/v1/item/6a834a1081ad96f0843ab077/download)
 
-[Download (All OS) v2.4.3](https://viame.kitware.com/api/v1/item/627b32b1994809b024f207a7/download)
+[Download (All OS) v2.5](https://viame.kitware.com/api/v1/item/69f0e2f521b2f31e1c6bfbd4/download)
 
 
 ### Arctic Seals

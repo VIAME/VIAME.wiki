@@ -128,7 +128,7 @@ This list contains models people have developed for specific domains and target 
 [Download (All OS)](https://viame.kitware.com/api/v1/file/6a6387e9bc0a57110860881b/download)
 
 
-### Gulf Fish Identification Track (GFIT) Fish Tracking and Classifiers
+### Gulf Fish Identification Track (GFIT) Trackers and Classifiers
 
 **Description:** Detects, tracks, and classifies a large number (~150) of fish species, mostly in the Gulf of Mexico
 

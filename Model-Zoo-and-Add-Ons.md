@@ -138,7 +138,7 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v3.0
 
-[Download (All OS) v3.0](https://viame.kitware.com/api/v1/item/6a834a1081ad96f0843ab077/download)
+[Download (All OS) v3.0](https://viame.kitware.com/api/v1/item/6a83ab0857cbb04b9b2f4493/download)
 
 [Download (All OS) v2.5](https://viame.kitware.com/api/v1/item/69f0e2f521b2f31e1c6bfbd4/download)
 

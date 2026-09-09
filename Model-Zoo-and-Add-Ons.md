@@ -18,9 +18,9 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Architectures/Frameworks:** PyTorch, RF-DETR
 
-**Version:** v2.1
+**Version:** v2.3
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6a75367956d7c3abbe88932b/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa0783f32a37c12f2fa53a5/download)
 
 
 ### Generic Object Proposer
@@ -31,9 +31,9 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Architectures/Frameworks:** PyTorch, RF-DETR
 
-**Version:** v2.0
+**Version:** v2.1
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6a76362456d7c3abbe88fd9a/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa0784032a37c12f2fa53a7/download)
 
 
 ## Additional Generic Add-Ons
@@ -49,9 +49,9 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Authors/Source:** Model by Meta, interactive component by KW
 
-**Version:** v1.1
+**Version:** v1.2
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/69c42957dc8332f478b60389/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa07877991892abb723e295/download)
 
 
 ### SAM3 Text Query Segmentation and Tracking Models
@@ -66,7 +66,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Version:** v1.1
 
-[Download (All OS)](https://drive.google.com/file/d/1Oe-2xvuPsbPiySUn4etkvI0Na5RNjkAf/view?usp=drive_link)
+[Download (All OS)](https://drive.google.com/file/d/1-nmqej6B-pVOn8yk5-DbKwD-Wk7hxF04/view?usp=drive_link)
 
 
 ### Community Fish Detection Models
@@ -79,9 +79,9 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **License:** See [Ultralytics Repo](https://github.com/ultralytics/ultralytics/blob/main/LICENSE) and included which has some restrictions against commercial use
 
-**Version:** v1.0
+**Version:** v1.2
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6a7536765584f7704ef009b6/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa0783b991892abb723e28c/download)
 
 
 ### ConvNext Low-Shot Models
@@ -123,9 +123,9 @@ This list contains models people have developed for specific domains and target 
 
 **Authors:** Kitware, NOAA AKFSC MML
 
-**Version:** v3.2
+**Version:** v3.3
 
-[Download (All OS)](https://viame.kitware.com/api/v1/file/6a6387e9bc0a57110860881b/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa0787c32a37c12f2fa53ae/download)
 
 
 ### Gulf Fish Identification Track (GFIT) Trackers and Classifiers
@@ -138,7 +138,7 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v3.0
 
-[Download (All OS) v3.0](https://viame.kitware.com/api/v1/item/6a875f86991892abb722d736/download)
+[Download (All OS) v3.0](https://viame.kitware.com/api/v1/item/6aa0ce0c991892abb723e785/download)
 
 [Download (All OS) v2.5](https://viame.kitware.com/api/v1/item/69f0e2f521b2f31e1c6bfbd4/download)
 
@@ -177,9 +177,9 @@ This list contains models people have developed for specific domains and target 
 
 **Authors:** Kitware, Coonamesett Farm Foundation, NOAA NEFSC
 
-**Version:** v2.4
+**Version:** v2.8
 
-[Download (Linux)](https://viame.kitware.com/girder/api/v1/file/685eecb7a2df48d3c1ae8bfb/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa07a7b32a37c12f2fa53b1/download)
 
 
 ### MOUSS Deep 7 Bottomfish Models

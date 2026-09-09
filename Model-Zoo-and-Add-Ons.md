@@ -94,7 +94,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Version:** v1.1
 
-[Download (Linux)](https://viame.kitware.com/girder/api/v1/item/64e2c485ef791ec92a7221b2/download)
+[Download (Linux)](https://viame.kitware.com/api/v1/item/64e2c485ef791ec92a7221b2/download)
 
 
 ### Additional Darknet YOLO Architectures

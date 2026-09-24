@@ -166,15 +166,15 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 ### ConvNext Low-Shot Models
 
-**Description:** Training configs useful for generating models with less training data than normal
+**Description:** Training configs useful for generating models with less training data than normal, with the ConvNeXt XL cascade baseline they start from. Also carries the DARPA LEARN novelty detection pipelines (ReMax over ConvNeXt and DINO xView detectors), the unsupervised MaskCut segmenter, and a 10-shot CutLER example detector.
 
-**Architectures/Frameworks:** convnext, mmdetection with custom loss
+**Architectures/Frameworks:** convnext, mmdetection with custom loss, DINO, CutLER, MaskCut, ReMax
 
 **Authors/Source:** Kitware, DARPA
 
-**Version:** v1.2
+**Version:** v1.3
 
-[Download (Linux)](https://viame.kitware.com/api/v1/item/6ab570f5f5210eb39c11f262/download)
+[Download (Linux)](https://viame.kitware.com/api/v1/item/6ab585402d17596fb9c5d44a/download)
 
 
 ### Additional Darknet YOLO Architectures

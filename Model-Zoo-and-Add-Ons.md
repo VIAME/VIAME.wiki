@@ -36,21 +36,6 @@ Default models are included in the base install of VIAME, but are relisted on th
 [Download (All OS)](https://viame.kitware.com/api/v1/item/6aaa0ca7e4e84dbe3cb5b406/download)
 
 
-### RF-DETR Seed Models
-
-**Description:** COCO-pretrained RF-DETR weights (large, nano, and segmentation-large) that the RF-DETR training configs start from. Installing this pack means training does not need to download them at run time.
-
-**Architectures/Frameworks:** PyTorch, RF-DETR
-
-**Authors/Source:** Roboflow
-
-**License:** Apache 2.0
-
-**Version:** v1.0
-
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab57100f5210eb39c11f268/download)
-
-
 ## Additional Generic Add-Ons
 
 Generic add-ons provide additional functionality that are not present in the base installation of VIAME, but can be applied to wider number of problems and are not targeting a single domain.
@@ -84,6 +69,21 @@ Generic add-ons provide additional functionality that are not present in the bas
 [Download (All OS)](https://drive.google.com/file/d/1q5KrhmpN7BJPFOp59wmt7jZb_fFWG4Nf/view?usp=sharing)
 
 
+### RF-DETR Seed Models
+
+**Description:** COCO-pretrained RF-DETR weights (large, nano, and segmentation-large) that the RF-DETR training configs start from. Installing this pack means training does not need to download them at run time.
+
+**Architectures/Frameworks:** PyTorch, RF-DETR
+
+**Authors/Source:** Roboflow
+
+**License:** Apache 2.0
+
+**Version:** v1.0
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab57100f5210eb39c11f268/download)
+
+
 ### Community Fish Detection Models
 
 **Description:** Additional fish detection models trained for the [community fish detection](https://github.com/filippovarini/community-fish-detector) project on an aggregate of many fish projects
@@ -97,19 +97,6 @@ Generic add-ons provide additional functionality that are not present in the bas
 **Version:** v1.2
 
 [Download (All OS)](https://viame.kitware.com/api/v1/item/6aa0783b991892abb723e28c/download)
-
-
-### ConvNext Low-Shot Models
-
-**Description:** Training configs useful for generating models with less training data than normal
-
-**Architectures/Frameworks:** convnext, mmdetection with custom loss
-
-**Authors/Source:** Kitware, DARPA
-
-**Version:** v1.2
-
-[Download (Linux)](https://viame.kitware.com/api/v1/item/6ab570f5f5210eb39c11f262/download)
 
 
 ### Fast Foundation Stereo Models
@@ -168,18 +155,31 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Description:** Single-object short-term trackers used to track user selections in DIVE, with SiamMask (box and mask) and SiamRPN++ (box only) models plus training configs for both.
 
-**Architectures/Frameworks:** PyTorch, pysot
+**Architectures/Frameworks:** PyTorch
 
-**Authors/Source:** pysot (SenseTime), VIAME integration and training by Kitware
+**Authors/Source:** Kitware/PYSOT
 
 **Version:** v1.3
 
 [Download (All OS)](https://viame.kitware.com/api/v1/item/6ab5710ef5210eb39c11f26d/download)
 
 
+### ConvNext Low-Shot Models
+
+**Description:** Training configs useful for generating models with less training data than normal
+
+**Architectures/Frameworks:** convnext, mmdetection with custom loss
+
+**Authors/Source:** Kitware, DARPA
+
+**Version:** v1.2
+
+[Download (Linux)](https://viame.kitware.com/api/v1/item/6ab570f5f5210eb39c11f262/download)
+
+
 ### Additional Darknet YOLO Architectures
 
-**Description:** Every Darknet training config in VIAME with the network definitions and seed weights they start from, for training YOLO models with the older darknet framework
+**Description:** Every Darknet training config in VIAME with the network definitions and seed weights they start from, for training YOLO models with the older darknet framework. Training through Darknet is fairly deprecated.
 
 **Architectures/Frameworks:** Darknet / YOLO-v4-csp-s, YOLO-v4-csp-m, YOLO-v7-s
 

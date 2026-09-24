@@ -79,9 +79,9 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **License:** Apache 2.0
 
-**Version:** v1.0
+**Version:** v1.1
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab57100f5210eb39c11f268/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab594eff5210eb39c1209eb/download)
 
 
 ### Community Fish Detection Models

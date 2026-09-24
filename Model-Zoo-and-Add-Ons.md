@@ -18,9 +18,9 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Architectures/Frameworks:** PyTorch, RF-DETR
 
-**Version:** v2.3
+**Version:** v2.5
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa0783f32a37c12f2fa53a5/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab570faf5210eb39c11f264/download)
 
 
 ### Generic Object Proposer
@@ -31,9 +31,24 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Architectures/Frameworks:** PyTorch, RF-DETR
 
-**Version:** v2.1
+**Version:** v2.2
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa0784032a37c12f2fa53a7/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6aaa0ca7e4e84dbe3cb5b406/download)
+
+
+### RF-DETR Seed Models
+
+**Description:** COCO-pretrained RF-DETR weights (large, nano, and segmentation-large) that the RF-DETR training configs start from. Installing this pack means training does not need to download them at run time.
+
+**Architectures/Frameworks:** PyTorch, RF-DETR
+
+**Authors/Source:** Roboflow
+
+**License:** Apache 2.0
+
+**Version:** v1.0
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab57100f5210eb39c11f268/download)
 
 
 ## Additional Generic Add-Ons
@@ -49,9 +64,9 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Authors/Source:** Model by Meta, interactive component by KW
 
-**Version:** v1.2
+**Version:** v1.3
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa07877991892abb723e295/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab57103f5210eb39c11f26a/download)
 
 
 ### SAM3 Text Query Segmentation and Tracking Models
@@ -66,7 +81,7 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Version:** v1.1
 
-[Download (All OS)](https://drive.google.com/file/d/1-nmqej6B-pVOn8yk5-DbKwD-Wk7hxF04/view?usp=drive_link)
+[Download (All OS)](https://drive.google.com/file/d/1q5KrhmpN7BJPFOp59wmt7jZb_fFWG4Nf/view?usp=sharing)
 
 
 ### Community Fish Detection Models
@@ -92,22 +107,87 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **Authors/Source:** Kitware, DARPA
 
+**Version:** v1.2
+
+[Download (Linux)](https://viame.kitware.com/api/v1/item/6ab570f5f5210eb39c11f262/download)
+
+
+### Fast Foundation Stereo Models
+
+**Description:** Fast Foundation Stereo disparity estimation exported to ONNX, with an optional TensorRT engine, for interactive stereo measurement and the measure-from-annotations pipelines in DIVE. Ships 0.25x and 0.50x service-scale variants for smaller GPUs.
+
+**Architectures/Frameworks:** ONNX, TensorRT, Foundation Stereo
+
+**Authors/Source:** Foundation Stereo by NVIDIA, VIAME export and pipelines by Kitware
+
 **Version:** v1.1
 
-[Download (Linux)](https://viame.kitware.com/api/v1/item/64e2c485ef791ec92a7221b2/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab570fbf5210eb39c11f266/download)
+
+
+### DINO Stereo Point Matching Models
+
+**Description:** DINOv2 features that pre-select candidates for normalized cross-correlation matching along the epipolar line, for interactive stereo point matching and measurement from annotations. Requires a GPU.
+
+**Architectures/Frameworks:** PyTorch, DINOv2
+
+**Authors/Source:** DINOv2 by Meta, matching pipelines by Kitware
+
+**Version:** v1.0
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6aaa0fd5e4e84dbe3cb5b40d/download)
+
+
+### Camera Alignment Models
+
+**Description:** MINIMA-LoFTR cross-spectral matcher used to register two- and three-camera rigs, pooling one homography per camera pair over many frames and writing a DIVE camera registration with per-frame observations and quality statistics.
+
+**Architectures/Frameworks:** PyTorch, MINIMA, LoFTR
+
+**Authors/Source:** MINIMA and LoFTR authors, registration pipelines by Kitware
+
+**Version:** v1.3
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa07873991892abb723e293/download)
+
+
+### SRNN Appearance Tracker Models
+
+**Description:** Siamese RNN multi-object tracker, a modified "Tracking the Untrackable" implementation trained on assorted fish data. The pack's common tracker keeps ByteTrack as the default and exposes SRNN as a selectable tracker in DIVE, along with a training config for new SRNN models.
+
+**Architectures/Frameworks:** PyTorch
+
+**Authors/Source:** Kitware
+
+**Version:** v1.1
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab571122d17596fb9c5d3c3/download)
+
+
+### SiamMask and SiamRPN++ Short-Term Trackers
+
+**Description:** Single-object short-term trackers used to track user selections in DIVE, with SiamMask (box and mask) and SiamRPN++ (box only) models plus training configs for both.
+
+**Architectures/Frameworks:** PyTorch, pysot
+
+**Authors/Source:** pysot (SenseTime), VIAME integration and training by Kitware
+
+**Version:** v1.3
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab5710ef5210eb39c11f26d/download)
 
 
 ### Additional Darknet YOLO Architectures
 
-**Description:** Additional YOLO architectures for model training using the older darknet framework
+**Description:** Every Darknet training config in VIAME with the network definitions and seed weights they start from, for training YOLO models with the older darknet framework
 
-**Architectures/Frameworks:** Darknet / YOLO-v4, YOLO-v4-csp, YOLO-v7-s
+**Architectures/Frameworks:** Darknet / YOLO-v4-csp-s, YOLO-v4-csp-m, YOLO-v7-s
 
 **Authors/Source:** Darknet (Alexey B fork)
 
 **Version:** v1.0
 
-[Download (All OS)](https://data.kitware.com/api/v1/item/656fd7b6dfc0e5d60cffa247/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab57a7ff5210eb39c11f2af/download)
 
 
 ## Problem-Specific Models
@@ -123,9 +203,9 @@ This list contains models people have developed for specific domains and target 
 
 **Authors:** Kitware, NOAA AKFSC MML
 
-**Version:** v3.3
+**Version:** v3.4
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6aa0787c32a37c12f2fa53ae/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab571082d17596fb9c5d3be/download)
 
 
 ### Gulf Fish Identification Track (GFIT) Trackers and Classifiers
@@ -138,7 +218,7 @@ This list contains models people have developed for specific domains and target 
 
 **Version:** v3.0
 
-[Download (All OS) v3.0](https://viame.kitware.com/api/v1/item/6aa0ce0c991892abb723e785/download)
+[Download (All OS) v3.0](https://viame.kitware.com/api/v1/item/6aaa0d09e4e84dbe3cb5b409/download)
 
 [Download (All OS) v2.5](https://viame.kitware.com/api/v1/item/69f0e2f521b2f31e1c6bfbd4/download)
 
@@ -151,9 +231,9 @@ This list contains models people have developed for specific domains and target 
 
 **Authors:** NOAA AKFSC Marine Mammals Lab, Yuval B, Microsoft, Kitware
 
-**Version:** v1.0.10
+**Version:** v1.12
 
-[Download (Windows)](https://data.kitware.com/api/v1/item/5e30b8ffaf2e2eed3545bff6/download), [Download (Linux)](https://data.kitware.com/api/v1/item/5e30b283af2e2eed3545a888/download) 
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab570e72d17596fb9c5d3b7/download)
 
 
 ### EM Tuna Detectors
@@ -206,3 +286,29 @@ This list contains models people have developed for specific domains and target 
 **Version:** v1.1
 
 [Download (All OS)](https://viame.kitware.com/api/v1/item/627b3289ea630db5587b577d/download)
+
+
+### SWFSC Aerial Penguin Models
+
+**Description:** Detects penguins in aerial imagery captured from fixed-wing aircraft and drones
+
+**Species:** Penguins
+
+**Authors:** NOAA SWFSC, Kitware
+
+**Version:** v1.1
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/615bc7aa7e5c13a5bb9af7a7/download)
+
+
+### Grouper Moon Models
+
+**Description:** Detection and tracking models developed for the Grouper Moon project's underwater video of spawning aggregations
+
+**Species:** Nassau Grouper
+
+**Authors:** Grouper Moon Project, Kitware
+
+**Version:** v1.0
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/68001795334bc54295c78afd/download)

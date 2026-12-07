@@ -18,9 +18,9 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Architectures/Frameworks:** PyTorch, RF-DETR
 
-**Version:** v2.5
+**Version:** v2.6
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab570faf5210eb39c11f264/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6b163a3f7ba09ca4ba6fa4ec/download)
 
 
 ### Generic Object Proposer

@@ -18,9 +18,9 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Architectures/Frameworks:** PyTorch, RF-DETR
 
-**Version:** v2.6
+**Version:** v2.7
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6b163a3f7ba09ca4ba6fa4ec/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6b201250d6733b955bc4aa03/download)
 
 
 ### Generic Object Proposer
@@ -31,9 +31,9 @@ Default models are included in the base install of VIAME, but are relisted on th
 
 **Architectures/Frameworks:** PyTorch, RF-DETR
 
-**Version:** v2.2
+**Version:** v2.3
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6aaa0ca7e4e84dbe3cb5b406/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6b20124b4817bb0927090629/download)
 
 
 ## Additional Generic Add-Ons
@@ -64,9 +64,9 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **License:** Custom, see inside of distribution or on [SAM3 github](https://github.com/facebookresearch/sam3/blob/main/LICENSE)
 
-**Version:** v1.1
+**Version:** v3.2
 
-[Download (All OS)](https://drive.google.com/file/d/1q5KrhmpN7BJPFOp59wmt7jZb_fFWG4Nf/view?usp=sharing)
+[Download (All OS)](https://drive.google.com/file/d/1EtWe2yRjYrCaRWhwPsx40N2jIul02iZ7/view?usp=sharing)
 
 
 ### RF-DETR Seed Models
@@ -79,9 +79,24 @@ Generic add-ons provide additional functionality that are not present in the bas
 
 **License:** Apache 2.0
 
-**Version:** v1.1
+**Version:** v1.2
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab594eff5210eb39c1209eb/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6b201256d6733b955bc4aa05/download)
+
+
+### DEIMv2 Seed Models
+
+**Description:** COCO-pretrained DEIMv2 weights (DINOv3 backbone, X size) that the DEIMv2 training configs start from. Installing this pack means training does not need to download them at run time.
+
+**Architectures/Frameworks:** PyTorch, DEIMv2
+
+**Authors/Source:** Intellindust
+
+**License:** Apache 2.0, see the [VIAME DEIMv2 fork](https://github.com/VIAME/DEIMv2/blob/viame/main/LICENSE). These weights and the code VIAME builds predate DEIMv2's August 2026 license change. Newer DEIMv2 releases are under the more limited [DEIMv2 License](https://github.com/Intellindust-AI-Lab/DEIMv2/blob/master/LICENSE.md), which allows non-commercial use only, so users who switch to a more recent version are bound by it instead.
+
+**Version:** v1.0
+
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6b20125a4817bb092709062d/download)
 
 
 ### Community Fish Detection Models
@@ -203,9 +218,9 @@ This list contains models people have developed for specific domains and target 
 
 **Authors:** Kitware, NOAA AKFSC MML
 
-**Version:** v3.4
+**Version:** v3.5
 
-[Download (All OS)](https://viame.kitware.com/api/v1/item/6ab571082d17596fb9c5d3be/download)
+[Download (All OS)](https://viame.kitware.com/api/v1/item/6b20124a4817bb0927090627/download)
 
 
 ### Gulf Fish Identification Track (GFIT) Trackers and Classifiers
